@@ -1,0 +1,11 @@
+node_modules/
+.env
+dist/
+build/
+.DS_Store
+*.log
+.vscode/
+frontend/node_modules/
+backend/node_modules/
+frontend/dist/
+frontend/build/
